@@ -290,6 +290,8 @@ class OddsPortalScraper(BaseScraper):
         self.logger.info("Analyzing pagination information...")
 
         # Find all pagination links
+        from time import sleep
+        sleep(10)
         pagination_links = await page.query_selector_all("a.pagination-link:not([rel='next'])")
         self.logger.info(f"Found {len(pagination_links)} pagination links")
 
