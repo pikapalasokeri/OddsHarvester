@@ -96,6 +96,9 @@ SPORTS_LEAGUES_URLS_MAPPING = {
         "concacaf-champions-cup": "https://www.oddsportal.com/football/north-central-america/concacaf-champions-cup",
         "afc-champions-league": "https://www.oddsportal.com/football/asia/afc-champions-league",
         "uefa-nations-league": "https://www.oddsportal.com/football/europe/uefa-nations-league",
+        "sweden-allsvenskan": "https://www.oddsportal.com/football/sweden/allsvenskan",
+        "sweden-superettan": "https://www.oddsportal.com/football/sweden/superettan",
+        "norway-elitserien": "https://www.oddsportal.com/football/norway/eliteserien",
     },
     Sport.TENNIS: {
         "atp-acapulco": "https://www.oddsportal.com/tennis/mexico/atp-acapulco",
